@@ -1,0 +1,1 @@
+import{tt as e}from"./site-yAje3H30.js";import{p as t}from"./setRef-D27C61tg.js";function n(e,t=166){let n;function r(...r){clearTimeout(n),n=setTimeout(()=>{e.apply(this,r)},t)}return r.clear=()=>{clearTimeout(n)},r}var r=e,i=t;export{r as n,n as r,i as t};

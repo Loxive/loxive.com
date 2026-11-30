@@ -1,1 +1,0 @@
-import{g as e,v as t,vt as n}from"./site-C21pbuiO.js";import{_ as r,g as i}from"./index-CYjeODZZ.js";var a=n();function o({title:n}){let o=n.split(`·`).map(e=>e.trim()).join(`, `);return(0,a.jsx)(t,{component:`section`,"data-stage-zone":``,sx:r,children:(0,a.jsx)(e,{variant:`h1`,sx:i,children:o})})}export{o as t};
