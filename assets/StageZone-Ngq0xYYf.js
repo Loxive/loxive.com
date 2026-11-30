@@ -1,1 +1,0 @@
-import{g as e,v as t,vt as n}from"./site-CgA1gdR9.js";import{n as r,r as i}from"./MailtoCta-DqSUKrQ_.js";var a=n();function o({title:n}){let o=n.split(`·`).map(e=>e.trim()).join(`, `);return(0,a.jsx)(t,{component:`section`,"data-stage-zone":``,sx:i,children:(0,a.jsx)(e,{variant:`h1`,sx:r,children:o})})}export{o as t};
