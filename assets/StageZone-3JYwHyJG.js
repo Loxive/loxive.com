@@ -1,0 +1,1 @@
+import{St as e,_ as t,b as n}from"./site-Pr-rwITz.js";import{J as r,q as i}from"./index-CmOxsuog.js";var a=e();function o({title:e}){let o=e.split(`·`).map(e=>e.trim()).join(`, `);return(0,a.jsx)(n,{component:`section`,"data-stage-zone":``,sx:r,children:(0,a.jsx)(t,{variant:`h1`,sx:i,children:o})})}export{o as t};
